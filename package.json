@@ -60,7 +60,7 @@
     "@swc/jest": "^0.2.0",
     "@types/jest": "^30.0.0",
     "@types/lodash": "^4",
-    "@types/node": "^25.9.2",
+    "@types/node": "^26.2.0",
     "jest": "^30.0.0",
     "jest-environment-node": "^30.0.0",
     "prettier": "^3.4.0",
