@@ -54,7 +54,7 @@
     "@backstage/cli": "^0.36.2",
     "@backstage/plugin-scaffolder-node": "^0.13.3",
     "lodash": "^4.17.21",
-    "zod": "4.4.3"
+    "zod": "4.5.1"
   },
   "devDependencies": {
     "@swc/jest": "^0.2.0",
